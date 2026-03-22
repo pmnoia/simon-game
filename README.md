@@ -12,12 +12,10 @@ A web-based recreation of the classic electronic memory game, built entirely wit
 ## 🛠️ Tech Stack
 
 - **Structure:** HTML5
-- **Styling:** CSS3 (Flexbox/Grid, Animations)
-- **Logic:** Vanilla JavaScript (DOM manipulation, event listeners, arrays)
+- **Styling:** CSS3
+- **Logic:** Vanilla JavaScript
 
 ## 🚀 How to Play
-
-Because this project uses plain HTML, CSS, and JavaScript, no complex installation or build tools are required!
 
 ### Running Locally
 
