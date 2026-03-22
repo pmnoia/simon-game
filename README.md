@@ -35,5 +35,7 @@ Because this project uses plain HTML, CSS, and JavaScript, no complex installati
    ```
 
 3. **Run the game:**
+
    Double click `index.js`
+
 # simon-game
